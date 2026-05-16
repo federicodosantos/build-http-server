@@ -1,0 +1,7 @@
+{
+  "buildcommand": "",
+  "language": "go",
+  "lastaction": "run",
+  "lastuuid": "f43ef4cd-fc07-4ad0-9f6d-efa536e2584e",
+  "runcommand": "go run main.go"
+}
